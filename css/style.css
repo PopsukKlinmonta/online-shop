@@ -1,0 +1,214 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Tahoma, sans-serif;
+    background-color: #eeeeee;
+}
+
+#wrapper {
+    width: 1000px;
+    margin: 0 auto;
+    background-color: white;
+}
+
+#header {
+    width: 100%;
+    background-color: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+#topmenu {
+    width: 100%;
+    background-color: #34495e;
+}
+
+#topmenu ul {
+    list-style: none;
+}
+
+#topmenu li {
+    float: left;
+}
+
+#topmenu li a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 10px 25px;
+}
+
+#topmenu li a:hover {
+    background-color: #16a085;
+}
+
+#sidemenu {
+    float: left;
+    width: 22%;
+    background-color: #f0f0f0;
+    padding: 15px;
+    min-height: 500px;
+}
+
+#sidemenu h3 {
+    margin-bottom: 10px;
+}
+
+#sidemenu ul {
+    list-style: none;
+}
+
+#sidemenu li a {
+    display: block;
+    color: #333333;
+    text-decoration: none;
+    padding: 8px 5px;
+    border-bottom: 1px solid #cccccc;
+}
+
+#sidemenu li a:hover {
+    background-color: #16a085;
+    color: white;
+}
+
+#content {
+    float: left;
+    width: 78%;
+    padding: 20px;
+    min-height: 500px;
+}
+
+#content h2 {
+    margin-bottom: 10px;
+}
+
+.category {
+    clear: both;
+    background-color: #16a085;
+    color: white;
+    padding: 8px 15px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.card {
+    float: left;
+    width: 31%;
+    margin: 1%;
+    border: 1px solid #cccccc;
+    padding: 10px;
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+}
+
+.card h4 {
+    margin-top: 8px;
+}
+
+.price {
+    color: red;
+    font-weight: bold;
+    margin: 5px 0;
+}
+
+.card a.btn {
+    display: inline-block;
+    background-color: #3498db;
+    color: white;
+    text-decoration: none;
+    padding: 5px 15px;
+    margin-top: 5px;
+}
+
+.card a.btn:hover {
+    background-color: #2980b9;
+}
+
+.detail-pic {
+    float: left;
+    width: 45%;
+    margin-right: 3%;
+    border: 1px solid #cccccc;
+    padding: 5px;
+}
+
+.detail-pic img {
+    width: 100%;
+}
+
+.detail-text {
+    float: left;
+    width: 52%;
+}
+
+.detail-text .price {
+    font-size: 24px;
+}
+
+.detail-text ul {
+    margin: 10px 0 10px 25px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 15px 0;
+}
+
+th, td {
+    border: 1px solid #999999;
+    padding: 8px;
+    text-align: center;
+}
+
+th {
+    background-color: #2c3e50;
+    color: white;
+}
+
+.total td {
+    font-weight: bold;
+    color: red;
+    background-color: #f0f0f0;
+}
+
+.confirm-box {
+    background-color: #e8f8f0;
+    border: 2px solid #16a085;
+    text-align: center;
+    padding: 20px;
+    margin-bottom: 15px;
+}
+
+.btn2 {
+    display: inline-block;
+    background-color: #16a085;
+    color: white;
+    text-decoration: none;
+    padding: 10px 25px;
+    margin-top: 10px;
+}
+
+.btn2:hover {
+    background-color: #117a65;
+}
+
+.clear {
+    clear: both;
+}
+
+#footer {
+    width: 100%;
+    background-color: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
